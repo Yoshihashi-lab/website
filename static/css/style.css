@@ -730,6 +730,82 @@ details.news-item[open] summary::after {
   display: block;
 }
 
+/* 研究系譜（lab_history.html）埋め込みセクション */
+.lab-history-section {
+  margin-top: 40px;
+}
+
+.lab-history-card {
+  background-color: var(--color-white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: 0 2px 8px var(--color-shadow);
+  transition: box-shadow var(--transition);
+}
+
+.lab-history-card:hover {
+  box-shadow: 0 8px 24px var(--color-shadow-hover);
+}
+
+.lab-history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.lab-history-open-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 18px;
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: var(--color-white);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background var(--transition), border-color var(--transition), transform var(--transition);
+}
+
+.lab-history-open-btn:hover {
+  background-color: rgba(255, 255, 255, 0.28);
+  border-color: var(--color-white);
+  color: var(--color-white);
+  transform: translateY(-1px);
+}
+
+.lab-history-body {
+  width: 100%;
+  background-color: var(--color-white);
+}
+
+.lab-history-iframe {
+  width: 100%;
+  min-height: 920px;
+  border: none;
+  display: block;
+}
+
+@media (max-width: 640px) {
+  .lab-history-section {
+    margin-top: 28px;
+  }
+
+  .lab-history-open-btn {
+    padding: 6px 14px;
+    font-size: 0.8rem;
+  }
+
+  .lab-history-iframe {
+    min-height: 820px;
+  }
+}
+
 /* ============================================================
    MEMBER PAGE
    ============================================================ */

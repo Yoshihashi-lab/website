@@ -99,6 +99,27 @@
 
         </div>
 
+        <section class="lab-history-section reveal" aria-labelledby="lab-history-heading">
+          <div class="lab-history-card">
+            <div class="study-card-header lab-history-header">
+              <div>
+                <div class="study-card-number">Lab History</div>
+                <div id="lab-history-heading" class="study-card-title" style="font-size: 1.3rem;">
+                  これまでの研究系譜<br><span
+                    style="font-size: 1rem; font-weight: normal; opacity: 0.9;">（瓜谷研究室 研究系譜 2005〜2025年度）</span>
+                </div>
+              </div>
+              <a href="lab_history.html" target="_blank" rel="noopener noreferrer" class="lab-history-open-btn">
+                別タブで大きく開く <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+            <div class="lab-history-body">
+              <iframe src="lab_history.html?embed=1" id="lab-history-iframe" class="lab-history-iframe"
+                title="瓜谷研究室 研究系譜 2005〜2025年度" loading="lazy"></iframe>
+            </div>
+          </div>
+        </section>
+
       </div>
     </main>
 
@@ -111,6 +132,26 @@
 
   </div>
   <script src="static/js/main.js"></script>
+  <script>
+    (function () {
+      var iframe = document.getElementById('lab-history-iframe');
+      if (!iframe) return;
+      window.addEventListener('message', function (e) {
+        if (!e.data || e.data.type !== 'lab-history-resize') return;
+        var h = Number(e.data.height);
+        if (h > 0) {
+          iframe.style.minHeight = '0';
+          iframe.style.height = h + 'px';
+          iframe.setAttribute('scrolling', 'no');
+        }
+      });
+      iframe.addEventListener('load', function () {
+        if (iframe.contentWindow) {
+          iframe.contentWindow.postMessage({ type: 'lab-history-ping' }, '*');
+        }
+      });
+    })();
+  </script>
 </body>
 
 </html>
