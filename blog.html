@@ -48,12 +48,41 @@
 
       <div class="container">
         <h2 class="section-title">最新の記事</h2>
-
+        
         <div class="news-list" style="margin-bottom: 40px;">
+        <article class="news-item" style="display: block; padding: 32px; margin-bottom: 24px;">
+            <div style="margin-bottom: 16px; display: flex; align-items: center; gap: 12px;">
+              <span class="news-date">2026.11.22</span>
+              <span class="news-tag tag-practice" style="margin: 0;">イベント</span>
+            </div>
+            <h3 style="font-size: 1.5rem; margin-bottom: 20px; color: var(--color-primary);">研究室旅行</h3>
+
+            <div class="blog-chat chat-container"
+              style="display: flex; align-items: flex-start; gap: 20px; margin-top: 30px;">
+              <div class="chat-avatar"
+                style="flex-shrink: 0; width: 160px; height: 160px; border-radius: 50%; overflow: hidden; border: 3px solid #fff; box-shadow: 0 4px 8px rgba(0,0,0,0.1); background-color: #fff;">
+                <img src="static/img/IMG_5993.jpg" alt="藤原"
+                  style="width: 100%; height: 100%; object-fit: cover; object-position: center 38%; transform: scale(1.35);">
+              </div>
+              <div class="chat-bubble"
+                style="position: relative; background: #85e249; padding: 24px 28px; border-radius: 20px; font-size: 1.25rem; color: #111; line-height: 1.8; border-top-left-radius: 2px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+                <p style="margin-bottom: 0;">こんにちは。特任助教の藤原です。研究室旅行に行ってきました。</p>
+                <p style="margin-bottom: 0; margin-top: 10px;">高速増殖炉もんじゅの視察を行い、そのスケールの大きさと、</p>
+                <p style="margin-bottom: 0; margin-top: 10px;">着実に進む廃止措置の取り組みについて学ぶことができ、大変良い機会でした。</p>
+                <p style="margin-bottom: 0; margin-top: 10px;">また、個人的にこの日は私の誕生日でもあり、ケーキでお祝いをしてくれました。</p>
+                <p style="margin-bottom: 0; margin-top: 10px;">忘れられない最高の思い出になりました。</p>
+                <!-- 吹き出しの尻尾 -->
+                <div class="chat-tail"
+                  style="position: absolute; top: 0; left: -12px; width: 0; height: 0; border-top: 15px solid #85e249; border-left: 15px solid transparent;">
+                </div>
+              </div>
+            </div>
+          </article>
+
           <article class="news-item" style="display: block; padding: 32px; margin-bottom: 24px;">
             <div style="margin-bottom: 16px; display: flex; align-items: center; gap: 12px;">
               <span class="news-date">2026.08.01</span>
-              <span class="news-tag tag-event" style="margin: 0;">お知らせ</span>
+              <span class="news-tag tag-news" style="margin: 0;">学会参加報告</span>
             </div>
             <h3 style="font-size: 1.5rem; margin-bottom: 20px; color: var(--color-primary);">BNCT 学会</h3>
 
@@ -202,14 +231,17 @@
               cursor: pointer;
             }
 
-            .vlog-item img {
+            .vlog-item img,
+            .vlog-item video {
               width: 100%;
               height: 100%;
               object-fit: cover;
+              display: block;
               transition: transform 0.4s ease;
             }
 
-            .vlog-item:hover img {
+            .vlog-item:hover img,
+            .vlog-item:hover video {
               transform: scale(1.08);
             }
 
@@ -336,10 +368,9 @@
               <div class="vlog-title">学会発表の裏側</div>
             </div>
             <div class="vlog-item">
-              <img src="static/img/mosaic_Image_Ochiai.png" alt="Vlog">
+              <img src="static/img/mosaic_lab_trip.png" alt="Vlog">
               <div class="vlog-overlay"></div>
-
-              <div class="vlog-title">核融合エネルギー連合講演会で研究室の大先輩と</div>
+              <div class="vlog-title">研究室旅行に行きました</div>
             </div>
             <div class="vlog-item">
               <img src="static/img/mosaic_Image_Rengo.png" alt="Vlog">
@@ -360,10 +391,10 @@
               <div class="vlog-title">日本中性子捕捉療法学会 打ち上げ</div>
             </div>
             <div class="vlog-item">
-              <img src="static/img/1-s2.0-S0969804325004269-gr5_lrg.jpg" alt="Vlog">
+              <img src="static/img/lab_trip_2026_3.png" alt="Vlog">
               <div class="vlog-overlay"></div>
 
-              <div class="vlog-title">γ-H2AX Foci</div>
+              <div class="vlog-title">研究室旅行2026 ver 3</div>
             </div>
             <div class="vlog-item">
               <img src="static/img/CR39_experiment.jpg" alt="Vlog">
@@ -375,7 +406,7 @@
               <img src="static/img/Ebi_Ogi_party.png" alt="Vlog">
               <div class="vlog-overlay"></div>
 
-              <div class="vlog-title">東北大　実験終わり</div>
+              <div class="vlog-title">東北大 実験終わり</div>
             </div>
           </div>
 
@@ -395,10 +426,10 @@
               <div class="vlog-title">博物館訪問</div>
             </div>
             <div class="vlog-item">
-              <img src="static/img/P1010022.JPG" alt="Vlog">
+              <img src="static/img/lab_trip_2026_2.png" alt="Vlog">
               <div class="vlog-overlay"></div>
 
-              <div class="vlog-title">NUANS</div>
+              <div class="vlog-title">研究室旅行 2026 ver 2</div>
             </div>
             <div class="vlog-item">
               <img src="static/img/soccer.jpg" alt="Vlog">
@@ -432,16 +463,10 @@
               <div class="vlog-title">新入生歓迎会</div>
             </div>
             <div class="vlog-item">
-              <img src="static/img/may_2026.png" alt="Vlog">
-              <div class="vlog-overlay"></div>
-
-              <div class="vlog-title">5月定例会</div>
-            </div>
-            <div class="vlog-item">
               <img src="static/img/mosaic_Image_BBQ.png" alt="Vlog">
               <div class="vlog-overlay"></div>
 
-              <div class="vlog-title">7 月 定例会 (BBQ)</div>
+              <div class="vlog-title">7月定例会 (BBQ)</div>
             </div>
 
             <div class="vlog-item">
@@ -449,6 +474,11 @@
               <div class="vlog-overlay"></div>
 
               <div class="vlog-title">院試お疲れ@2026</div>
+            </div>
+            <div class="vlog-item">
+              <video src="static/mov/lab_trip_2026.mp4" autoplay muted loop playsinline preload="metadata"></video>
+              <div class="vlog-overlay"></div>
+              <div class="vlog-title">研究室旅行@2026</div>
             </div>
           </div>
         </div>
