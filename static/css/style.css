@@ -755,6 +755,23 @@ details.news-item[open] summary::after {
   flex-wrap: wrap;
 }
 
+.lab-history-title-group {
+  min-width: 0;
+}
+
+.lab-history-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.lab-history-title-sub {
+  font-size: 1rem;
+  font-weight: normal;
+  opacity: 0.9;
+}
+
 .lab-history-open-btn {
   display: inline-flex;
   align-items: center;
@@ -794,6 +811,15 @@ details.news-item[open] summary::after {
 @media (max-width: 640px) {
   .lab-history-section {
     margin-top: 28px;
+  }
+
+  .lab-history-title {
+    font-size: 1.1rem;
+    white-space: normal;
+  }
+
+  .lab-history-title-sub {
+    font-size: 0.9rem;
   }
 
   .lab-history-open-btn {
